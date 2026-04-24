@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/openbook/static/css/main.a4408a8a.css",
+    "main.js": "/openbook/static/js/main.ea74b3ce.js",
+    "static/media/bg1.png": "/openbook/static/media/bg1.7b6b7467cd83f4871538.png",
+    "index.html": "/openbook/index.html",
+    "main.a4408a8a.css.map": "/openbook/static/css/main.a4408a8a.css.map",
+    "main.ea74b3ce.js.map": "/openbook/static/js/main.ea74b3ce.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a4408a8a.css",
+    "static/js/main.ea74b3ce.js"
+  ]
+}
